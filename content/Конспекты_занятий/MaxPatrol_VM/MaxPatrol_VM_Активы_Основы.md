@@ -43,6 +43,6 @@ MPVM работает с активами в три шага: **группиро
 - [[MaxPatrol_VM_Политики_Актуальности]]
 - [[MaxPatrol_VM_Сбор_Данных_Режимы_Сканирования]]
 - [[05_data_processing_vuln_computation]]
-- [[12_pdql_practice_cases]]
+- [[MaxPatrol_VM_Практические_Кейсы_PDQL]]
 - [[22_role_based_access]]
 - [[Инвентаризация_ИТ_активов]]

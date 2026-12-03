@@ -12,7 +12,7 @@ course: Киберзащитник
 # MaxPatrol VM и PDQL: карта кластера
 
 > [!abstract] Кратко
-> Карта кластера знаний по вебинару MaxPatrol VM. Шесть тематических веток: основы, язык PDQL, уязвимости, процессы, архитектура, перспектива. Каждая заметка связана со смежными — Obsidian собирает обратные ссылки и граф автоматически.
+> Карта кластера знаний по вебинару MaxPatrol VM. Шесть тематических веток: основы, язык PDQL, уязвимости, процессы, архитектура и перспектива, плюс отдельный слой практики. Каждая заметка связана со смежными — Obsidian собирает обратные ссылки и граф автоматически.
 
 ## 1. Зачем нужно
 Вебинар разбит на 26 заметок, и без карты он превращается в свалку. MOC решает три задачи: новичку даёт маршрут чтения, практику — справочник по синтаксису и кейсам, руководителю процесса — контур внедрения (активы → политики → дашборды).
@@ -53,19 +53,20 @@ flowchart TD
     ROAD --> N25[25 Q&A]
 ```
 
-- Язык запросов в этой связке — **PDQL (Positive Data Query Language)**; расшифровка и примеры — в [[06_pdql_language]].
-- Практика по запросам вынесена в отдельный слой: [[91_moc_practice]].
+- Язык запросов в этой связке — **PDQL (Positive Data Query Language)**; расшифровка и примеры — в [[MaxPatrol_VM_PDQL_Язык]].
+- Практика по запросам вынесена в отдельный слой: [[MaxPatrol_VM_Практика_MOC]].
 
 ## 4. Пример / команда
 Три маршрута чтения под разные роли:
 
 1. Новичок: [[MaxPatrol_VM_Введение]] → [[MaxPatrol_VM_Активы_Основы]] → ветка PDQL по порядку номеров.
-2. Практик, изучающий язык: [[06_pdql_language]] → [[10_filter_select_order]] → [[13_case_missing_kb_patch]].
-3. Руководитель процесса: [[MaxPatrol_VM_Активы_Основы]] → [[19_vuln_statuses_lifecycle]] → [[20_remediation_exclusion_policies]] → [[21_dashboards_widgets]].
+2. Практик, изучающий язык: [[MaxPatrol_VM_PDQL_Язык]] → [[MaxPatrol_VM_Порядок_Фильтров]] → [[MaxPatrol_VM_Кейс_Отсутствие_KB_Патча]].
+3. Руководитель процесса: [[MaxPatrol_VM_Активы_Основы]] → [[MaxPatrol_VM_Статусы_Уязвимостей]] → [[MaxPatrol_VM_Политики_Устранения_Исключения]] → [[MaxPatrol_VM_Дашборды_Виджеты]].
 
 ## 5. Для ИБ
 - Синтаксис в примерах кластера сверялся с открытыми источниками, но перед применением на живой системе проверяйте по официальной документации вендора — интерфейс продукта меняется между версиями.
 - Для SOC-аналитика кластер закрывает левую часть работы (уязвимости на активе) и помогает говорить с уязвимостным блоком на одном языке.
+- Ограничения и roadmap продукта — в [[MaxPatrol_VM_Ограничения_Roadmap]], сводные ответы на частые вопросы — в [[MaxPatrol_VM_Вопросы_Ответы]].
 
 ## 6. Вопросы для самопроверки
 1. Каковы шесть веток кластера и чем отличаются маршруты новичка, практика и руководителя?
@@ -76,26 +77,26 @@ flowchart TD
 - [[MaxPatrol_VM_Активы_Основы]]
 - [[MaxPatrol_VM_Политики_Актуальности]]
 - [[MaxPatrol_VM_Сбор_Данных_Режимы_Сканирования]]
-- [[05_data_processing_vuln_computation]]
-- [[06_pdql_language]]
-- [[07_object_model]]
-- [[07b_host_contexts_hierarchy]]
-- [[08_base_classes_query]]
-- [[09_aliases_table_ops]]
-- [[10_filter_select_order]]
-- [[11_qsearch]]
-- [[12_pdql_practice_cases]]
-- [[13_case_missing_kb_patch]]
-- [[14_grouping_os_software]]
-- [[15_bruteforce_dictionaries]]
-- [[16_vulnerability_passports]]
-- [[17_vulnerability_metrics]]
-- [[18_vulnerability_instances]]
-- [[19_vuln_statuses_lifecycle]]
-- [[20_remediation_exclusion_policies]]
-- [[21_dashboards_widgets]]
-- [[22_role_based_access]]
-- [[23_siem_mpm_shared_assets]]
-- [[24_limits_roadmap]]
-- [[25_qna]]
-- [[91_moc_practice]]
+- [[MaxPatrol_VM_Вычисление_Уязвимостей]]
+- [[MaxPatrol_VM_PDQL_Язык]]
+- [[MaxPatrol_VM_Объектная_Модель]]
+- [[MaxPatrol_VM_Иерархия_Контекстов]]
+- [[MaxPatrol_VM_Базовые_Классы_Запрос]]
+- [[MaxPatrol_VM_Псевдонимы_Табличные_Операции]]
+- [[MaxPatrol_VM_Порядок_Фильтров]]
+- [[MaxPatrol_VM_QSearch]]
+- [[MaxPatrol_VM_Практические_Кейсы_PDQL]]
+- [[MaxPatrol_VM_Кейс_Отсутствие_KB_Патча]]
+- [[MaxPatrol_VM_Группировка_ОС_Софт]]
+- [[MaxPatrol_VM_Брутфорс_Словари]]
+- [[MaxPatrol_VM_Паспорта_Уязвимостей]]
+- [[MaxPatrol_VM_Метрики_Уязвимостей]]
+- [[MaxPatrol_VM_Экземпляры_Уязвимостей]]
+- [[MaxPatrol_VM_Статусы_Уязвимостей]]
+- [[MaxPatrol_VM_Политики_Устранения_Исключения]]
+- [[MaxPatrol_VM_Дашборды_Виджеты]]
+- [[MaxPatrol_VM_Ролевая_Модель]]
+- [[MaxPatrol_VM_SIEM_MPM_Общая_База]]
+- [[MaxPatrol_VM_Ограничения_Roadmap]]
+- [[MaxPatrol_VM_Вопросы_Ответы]]
+- [[MaxPatrol_VM_Практика_MOC]]

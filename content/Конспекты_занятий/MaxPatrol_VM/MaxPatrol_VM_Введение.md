@@ -40,4 +40,4 @@ course: Киберзащитник
 ## Связи
 - [[MaxPatrol_VM_PDQL_MOC]]
 - [[MaxPatrol_VM_Активы_Основы]]
-- [[21_dashboards_widgets]]
+- [[MaxPatrol_VM_Дашборды_Виджеты]]
